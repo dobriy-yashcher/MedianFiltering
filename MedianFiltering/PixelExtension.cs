@@ -1,4 +1,4 @@
-﻿public static class PixelExtension    
+﻿public static class PixelExtension   
 {
     public static int Amount(this Pixel value)
     {
